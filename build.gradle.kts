@@ -1,6 +1,6 @@
 plugins {
 	id("base")
-	id("de.infolektuell.typst").version("0.8.0")
+	id("de.infolektuell.typst").version("1.0.1")
 }
 
 typst {
